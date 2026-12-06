@@ -99,9 +99,14 @@ export function MoreProjects() {
       <Reveal delay={120}>
         <div className="mt-8 grid gap-6 border border-border bg-ink-soft p-7 sm:p-10 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-12">
           <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-flame">Right now</p>
-          <p className="max-w-4xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:text-xl">
-            Right now I&apos;m researching frame-based monitoring for autonomous vehicles at UCSC’s AIEA Lab. On my own time, I&apos;m refreshing my computer architecture knowledge before writing an NES emulator in C++ and building AVScope, a C++ tool for benchmarking autonomous-vehicle experiments. I also love attending hackathons, conferences, and workshops—most recently, the AMD × Red Hat Infra Workshop! I&apos;m looking for a 2027 internship where I can ship something real, learn from experienced engineers, and be the least experienced person in the room for a while!
-          </p>
+          <div className="flex max-w-4xl flex-col gap-4 text-base leading-relaxed text-muted-foreground sm:text-lg lg:text-xl">
+            <p>
+              I&apos;m currently researching frame-based monitoring for autonomous vehicles at UCSC’s AIEA Lab. On the side, I&apos;m going lower in the stack: building SlugOS, my own operating system with a simpler, more consistent shell, to learn how an OS handles concurrency and memory, and writing an NES emulator in C++ to sharpen my bit manipulation and memory-mapping skills.
+            </p>
+            <p>
+              Lately: I completed my NVIDIA interview loop, visited Datadog at Salesforce Tower, and networked with hundreds of engineers and recruiters at SHPE 2026 in Indianapolis. I&apos;m looking for a 2027 internship.
+            </p>
+          </div>
         </div>
       </Reveal>
     </section>
