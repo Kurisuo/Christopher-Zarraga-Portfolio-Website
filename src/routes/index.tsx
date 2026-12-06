@@ -10,7 +10,7 @@ import { Contact } from "@/components/portfolio/Contact";
 
 const title = "Christopher Zarraga Jimenez — CS Student & Builder";
 const description =
-  "Computer Science and Applied Math at UC Santa Cruz. From a first Replit project to NVPilot at the NVIDIA campus hackathon — projects, code, and contact.";
+  "Computer Science at UC Santa Cruz. From a first Replit project to NVPilot at the NVIDIA campus hackathon — projects, code, and contact.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

@@ -9,7 +9,7 @@ const stats = [
   { value: "1st", label: ["COHORT FULL RIDE", "RECIPIENT AT UCSC"] },
   { value: "5", label: ["ENGINEERS LED", "ON VERIFI"] },
   { value: "First-gen", label: ["COLLEGE SCHOLAR", "IN SHPE"] },
-  { value: "3rd", label: ["YEAR AT UCSC", "CS + APPLIED MATH"] },
+  { value: "3rd", label: ["YEAR AT UCSC", "CS"] },
 ];
 
 const gallery: LightboxSlide[] = [
@@ -51,7 +51,7 @@ export function Hero() {
           Computer<br /><span className="text-ghost">Science</span>
         </h1>
         <p className="mt-7 max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl lg:text-[1.35rem] lg:leading-relaxed">
-          I&apos;m Christopher Zarraga — a CS major and Applied Math minor at UC Santa Cruz, here on the Sabatte Family full-ride scholarship, the first ever awarded by the university. I spend most of my time turning half-formed ideas into systems that actually run.
+          I&apos;m Christopher Zarraga — a CS major at UC Santa Cruz, here on the Sabatte Family full-ride scholarship, the first ever awarded by the university. I spend most of my time turning half-formed ideas into systems that actually run.
         </p>
       </Reveal>
 
