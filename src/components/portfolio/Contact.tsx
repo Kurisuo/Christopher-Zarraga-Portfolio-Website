@@ -25,8 +25,8 @@ export function Contact() {
 
         <Reveal delay={80}>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:text-xl">
-            Wanna come up with another 5 project ideas and start another 3
-            midway through? Contact me.
+            If you want to work together or need someone to spot you, let me
+            know.
           </p>
         </Reveal>
 
