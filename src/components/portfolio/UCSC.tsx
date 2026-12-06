@@ -40,7 +40,7 @@ const slides: Slide[] = [
     image: media("slide-shpe-2026.webp"),
     alt: "SHPE 2026 National Convention logo",
     caption: "SHPE 2026 Conference.",
-    body: "I got a $500 scholarship to attend the SHPE National Convention, then reached out to departments across UCSC to cover the rest — flights, hotel, the parts a scholarship doesn't touch. Several came through. It's the first time I've had to fund my own way to something, and it turned out the answer was mostly just asking. Last year's convention drew 10,000 attendees and 763 interview booths, and this fall I'll be walking into it.",
+    body: "After receiving travel funding through awards from UCSC's Baskin School of Engineering, I attended SHPE 2026 in Indianapolis! I spoke with recruiters from companies including NVIDIA, SpaceX, Morgan Stanley, and Honeywell, got valuable feedback on my resume, and was invited to private suite events with HP and Rockwell Automation. I also interviewed on-site with several companies and left with lasting connections across the industry. Grateful to Baskin Engineering for making this possible!",
   },
 ];
 
